@@ -59,7 +59,7 @@ const Project = () => {
       title: "Hotel Booking App",
       description: "A full-featured online hotel booking platform with payment integration and admin dashboard.",
       technologies: ["React", "Tailwind CSS", "Node.js", "Express.js", "MongoDB"],
-      demoLink: "https://hotel-booking-ulvb.vercel.app/",
+      demoLink: "https://hotel-booking-system-green-delta.vercel.app/",
       codeLink: "https://github.com/sanjaykarungu/HotelBookingSystem"
     },
     {
